@@ -1,4 +1,4 @@
 date=2026-12-02
-seq=94
-ts=1796180978
-scope=deep-sleep
+seq=95
+ts=1796180979
+scope=mqtt-pub
