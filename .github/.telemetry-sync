@@ -1,4 +1,4 @@
 date=2026-12-02
-seq=17
-ts=1796180901
-scope=deep-sleep
+seq=18
+ts=1796180902
+scope=ring-buffer
