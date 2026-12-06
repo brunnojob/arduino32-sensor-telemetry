@@ -1,4 +1,4 @@
 date=2026-12-06
-seq=60
-ts=1796582344
-scope=deep-sleep
+seq=61
+ts=1796582349
+scope=dht-driver
