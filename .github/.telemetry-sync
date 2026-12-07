@@ -1,4 +1,4 @@
 date=2026-12-07
-seq=203
-ts=1796614046
-scope=dht-driver
+seq=204
+ts=1796614049
+scope=ring-buffer
