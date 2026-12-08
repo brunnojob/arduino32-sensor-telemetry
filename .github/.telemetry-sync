@@ -1,4 +1,4 @@
 date=2026-12-08
-seq=24
-ts=1796705253
-scope=mqtt-pub
+seq=25
+ts=1796705259
+scope=dht-driver
