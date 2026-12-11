@@ -1,4 +1,4 @@
 date=2026-12-11
-seq=246
-ts=1796958570
-scope=mqtt-pub
+seq=247
+ts=1796958571
+scope=ring-buffer
